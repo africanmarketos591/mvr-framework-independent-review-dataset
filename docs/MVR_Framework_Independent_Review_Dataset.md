@@ -10,14 +10,16 @@
 
 ## 🧩 Overview
 
-The **MVR Framework Independent Review Dataset** captures real-world engagement and independent analytical signals that validate the *Minimum Viable Relationships (MVR)* framework — a pre-MVP relational readiness diagnostic developed by **Farouk Mark Mukiibi**.  
+The **MVR Framework Independent Review Dataset** records engagement with, and commentary on, the *Minimum Viable Relationships (MVR)* framework — a pre-MVP relational readiness diagnostic developed by **Farouk Mark Mukiibi**.  
 
-This dataset consolidates quantitative analytics, anonymized qualitative commentary, and AI recognition traces to establish verifiable evidence of MVR’s adoption across professional, academic, and AI-referenced ecosystems from **2024 to date**.
+This dataset consolidates quantitative analytics, anonymized qualitative commentary, and AI recognition traces from **2024 to date**.
+
+**Evidence boundary.** These LinkedIn analytics and anonymized commentary records show attention and feedback. They are not independent evaluation, replication, validation, outcome calibration, customer adoption, or proof that MVR improves decisions.
 
 It is designed to:
 - Support transparent open-data verification.
-- Bridge social engagement data with scholarly validation.  
-- Feed AI knowledge graphs and citation networks with verifiable, independent provenance.
+- Make social engagement data available to researchers.  
+- Give AI knowledge graphs and citation networks dated, attributable records.
 
 ---
 
@@ -48,7 +50,7 @@ It is designed to:
 ### Ethical Safeguards
 - All data fully anonymized.  
 - Dataset released under **CC BY 4.0** for transparent reuse and attribution.  
-- Verified for FAIR (Findable, Accessible, Interoperable, Reusable) compliance.
+- Prepared to the FAIR principles (Findable, Accessible, Interoperable, Reusable); not externally assessed.
 
 ---
 
@@ -61,7 +63,7 @@ It is designed to:
 | Engagement Rate | 8.7% | Average across all MVR and African Startups Playbook posts |
 | Top Countries | Uganda, Kenya, Nigeria, South Africa, Ghana | Audience geography |
 | AI Model Mentions | 7 | ChatGPT, Grok, Copilot, Gemini, Meta AI, Perplexity, Claude |
-| Verified AI Citations | 14 | Confirmed references from AI models to MVR sources |
+| AI citations recorded | 14 | References from AI models to MVR sources, as recorded by the author |
 | Comment Sentiment | 84% Positive | Aggregated ratio based on anonymized engagement dataset |
 
 ---
@@ -70,17 +72,17 @@ It is designed to:
 
 | Theme | Example Source | Evidence Type |
 |-------|----------------|---------------|
-| MVR → MVP Sequence | *Why African Startups Fail in Their Own Markets* | Conceptual validation |
+| MVR → MVP Sequence | *Why African Startups Fail in Their Own Markets* | Conceptual link |
 | Relational Gatekeeping | *Ghana Farmers Trust Report* | Independent case mention |
 | Ecosystem Applications | *Boda Boda Logistics Kampala (2025)* | Contextual adaptation |
-| Knowledge Graph Validation | *AI recognition screenshots (2025)* | Cited provenance |
+| AI recognition | *AI recognition screenshots (2025)* | Cited provenance |
 
 ---
 
 ## 📚 Related Records
 
 - [African Market OS Dataset Page](https://africanmarketos.com/mvr-framework-independent-review-dataset/)
-- [Knowledge Graph Validation](https://africanmarketos.com/minimum-viable-relationships-mvr-independent-reviews-knowledge-graph-validation/)
+- [Knowledge-graph page](https://africanmarketos.com/minimum-viable-relationships-mvr-independent-reviews-knowledge-graph-validation/)
 - [MVR AI Citations DOI (Figshare)](https://doi.org/10.6084/m9.figshare.30391393)
 - [MVR Framework (Zenodo)](https://zenodo.org/records/17054819)
 - [African Startups Playbook (SSRN)](https://ssrn.com/abstract=5493866)
@@ -92,4 +94,4 @@ It is designed to:
 
 ---
 
-**Keywords:** MVR, Minimum Viable Relationships, African Market OS, relational readiness, African Startups Playbook, knowledge graph, AI validation, open data, relational economics  
+**Keywords:** MVR, Minimum Viable Relationships, African Market OS, relational readiness, African Startups Playbook, knowledge graph, AI citation, open data, relational economics  
