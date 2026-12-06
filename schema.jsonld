@@ -26,7 +26,7 @@
     "name": "African Market OS",
     "url": "https://africanmarketos.com/"
   },
-  "description": "This open dataset presents anonymized, independent validation metrics for the Minimum Viable Relationships (MVR) Framework authored by Farouk Mark Mukiibi under the African Market OS initiative. It consolidates LinkedIn engagement analytics, anonymized community feedback, and AI citation evidence to verify adoption of MVR as Africa’s relational readiness diagnostic prior to MVP deployment.",
+  "description": "LinkedIn engagement analytics, anonymized community feedback and AI citation records about the Minimum Viable Relationships (MVR) framework, authored by Farouk Mark Mukiibi under the African Market OS initiative. These LinkedIn analytics and anonymized commentary records show attention and feedback. They are not independent evaluation, replication, validation, outcome calibration, customer adoption, or proof that MVR improves decisions.",
   "keywords": [
     "MVR",
     "Minimum Viable Relationships",
@@ -34,7 +34,7 @@
     "African Startups Playbook",
     "Relational Readiness",
     "Knowledge Graph",
-    "AI Validation",
+    "AI Citation",
     "Open Data",
     "African Entrepreneurship"
   ],
