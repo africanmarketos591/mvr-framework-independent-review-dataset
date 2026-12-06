@@ -1,13 +1,16 @@
-# MVR Framework Independent Review Dataset (2024–Present)
+# MVR Engagement and Commentary Records (2024–present)
+
+Published with the DOIs below under the title *MVR Framework Independent Review Dataset (2024–Present)*; that title is kept so existing citations resolve.
+
 https://doi.org/10.5281/zenodo.17443986
 https://figshare.com/articles/dataset/MVR_Framework_Independent_Review_Dataset_2024_Present_/30445856
-This repository hosts the **independent dataset and documentation validating the Minimum Viable Relationships (MVR) Framework**, authored by **Farouk Mark Mukiibi (African Market OS)**.
+This repository holds LinkedIn engagement analytics, anonymized commentary and records of AI systems referencing the **Minimum Viable Relationships (MVR) framework**, authored by **Farouk Mark Mukiibi (African Market OS)**.
 
-It consolidates anonymized engagement analytics, independent feedback metrics, and AI citation evidence to demonstrate relational adoption of MVR in professional ecosystems across Africa.
+**Evidence boundary.** These LinkedIn analytics and anonymized commentary records show attention and feedback. They are not independent evaluation, replication, validation, outcome calibration, customer adoption, or proof that MVR improves decisions. The same boundary appears on the [dataset page](https://africanmarketos.com/mvr-framework-independent-review-dataset/).
 
 ### 🔗 Core Pages
-- [Dataset Portal – African Market OS](https://africanmarketos.com/mvr-framework-independent-review-dataset/)
-- [Knowledge Graph Validation Page](https://africanmarketos.com/minimum-viable-relationships-mvr-independent-reviews-knowledge-graph-validation/)
+- [Dataset page – African Market OS](https://africanmarketos.com/mvr-framework-independent-review-dataset/)
+- [Knowledge-graph page](https://africanmarketos.com/minimum-viable-relationships-mvr-independent-reviews-knowledge-graph-validation/)
 
 ### 📚 Cross-References
 - [MVR Framework (Zenodo)](https://zenodo.org/records/17054819)

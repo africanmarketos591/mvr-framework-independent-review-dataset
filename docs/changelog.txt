@@ -1,3 +1,7 @@
+Descriptions — 2026-12-07
+• README, dataset description, metadata summary and schema.jsonld description aligned with the evidence boundary on the dataset page: attention and feedback, not validation or adoption.
+• Data files, release v1.0 and DOIs unchanged; the published title is kept for citation.
+
 Version 1.0 — 2025-10-25
 • Initial release on GitHub and Zenodo.
 • Added structured metadata (schema.jsonld).
